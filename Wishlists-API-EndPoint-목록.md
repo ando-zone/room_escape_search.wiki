@@ -5,7 +5,7 @@
 - **EndPoint**
     
     ```
-    **GET /api/v1/wishlists**
+    GET /api/v1/wishlists
     ```
     
     - **응답 코드 및 응답 본문:**
@@ -35,7 +35,7 @@
 - **EndPoint**
     
     ```
-    **POST /api/v1/wishlists**
+    POST /api/v1/wishlists
     ```
     
     **유저의 위시리스트 객체를 새로 생성합니다. 요청 시 필요한 속성은 다음과 같습니다.**
