@@ -25,31 +25,31 @@
             "pk": 1,
             "name": "키이스케이프",
             "description": "대한민국 1등 방탈출 카페",
-    	    "average_rating": 0
+            "average_rating": 0
         },
         {
             "pk": 2,
             "name": "방탈출, 단편선",
             "description": "We are, as a species, addicted to stories.",
-    	    "average_rating": 0
+            "average_rating": 0
         },
         {
             "pk": 3,
             "name": "넥스트에디션",
             "description": "한 편의 영화 같은 방탈출 카페",
-    	    "average_rating": 0
+            "average_rating": 0
         },
         {
             "pk": 4,
             "name": "제로월드",
             "description": ".",
-    	    "average_rating": 3.5
+            "average_rating": 3.5
         },
         {
             "pk": 5,
             "name": "솔버",
             "description": ".",
-    	    "average_rating": 0
+            "average_rating": 0
         }
     ]
     ```
