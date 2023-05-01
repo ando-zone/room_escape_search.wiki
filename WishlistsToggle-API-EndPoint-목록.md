@@ -14,7 +14,7 @@
     
     **성공 (HTTP 200 OK)**
     
-    >>> /api/v1/wishlists/4/rooms/1
+    Ex) /api/v1/wishlists/4/rooms/1
     
     ```json
     {
