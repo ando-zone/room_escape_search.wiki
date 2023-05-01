@@ -2,7 +2,7 @@
 
 - **EndPoint**
     
-    ```json
+    ```
     GET /api/v1/rooms/<int:pk>/reviews
     ```
     
@@ -47,7 +47,7 @@
     
 - **EndPoint**
     
-    ```json
+    ```
     POST /api/v1/rooms/<int:pk>/reviews
     ```
     
