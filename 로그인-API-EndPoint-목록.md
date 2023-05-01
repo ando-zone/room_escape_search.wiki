@@ -43,6 +43,5 @@ error | string | 패스워드가 틀린 경우 해당 에러 메시지를 전달
 }
 ```
 </code></pre>
-<p>username이나 password를 입력하지 않을 경우, 따로 response가 반환되지는 않음.</p>
 </li>
 </ul>
