@@ -37,9 +37,11 @@ message | string | 성공 메시지
 -- | -- | --
 error | string | 패스워드가 틀린 경우 해당 에러 메시지를 전달합니다.
 
-<pre><code class="language-json">{
-  &quot;error&quot;: &quot;패스워드가 틀립니다.&quot;
+```json
+{
+  "error": "패스워드가 틀립니다."
 }
+```
 </code></pre>
 <p>username이나 password를 입력하지 않을 경우, 따로 response가 반환되지는 않음.</p>
 </li>
