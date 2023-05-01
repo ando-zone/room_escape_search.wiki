@@ -74,7 +74,7 @@ Authenticated 유저인 경우, POST 요청 가능. 일반 유저인 경우 GET 
     
 - **EndPoint**
     
-    ```json
+    ```
     POST /api/v1/rooms
     ```
     
