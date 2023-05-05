@@ -166,6 +166,6 @@
     
     ```json
     {
-      "ok": "방이 성공적으로 삭제되었습니다."
+      "ok": "Room has been successfully deleted!"
     }
     ```
