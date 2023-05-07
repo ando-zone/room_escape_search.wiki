@@ -32,6 +32,7 @@
             "pk": 1,
             "name": "제로월드 강남점",
             "address": "서울특별시 서초구 서초대로 73길 40 지하 1층",
+            "booking_link": "https://www.dpsnnn.com/reserve",
             "brand": {
                 "pk": 4,
                 "name": "제로월드",
@@ -43,6 +44,7 @@
             "pk": 2,
             "name": "제로월드 성북점",
             "address": "서울특별시 성북구 오패산로 40 지상 3층",
+            "booking_link": "https://www.dpsnnn.com/reserve",
             "brand": {
                 "pk": 4,
                 "name": "제로월드",
