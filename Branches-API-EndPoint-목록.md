@@ -3,7 +3,7 @@
 - **EndPoint**
     
     ```
-    **GET /api/v1/branches**
+    GET /api/v1/branches
     ```
     
     - **쿼리 매개 변수(Query Parameters)**
