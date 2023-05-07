@@ -22,6 +22,7 @@
     | pk | number | 방탈출 지점의 고유 식별 번호 |
     | name | string | 방탈출 지점의 이름 |
     | address | string | 방탈출 지점의 주소 |
+    | booking_link | string | 해당 방탈출 지점에 대한 예약 링크 |
     | brand | string | 해당 방탈출 지점이 속한 브랜드의 정보 |
     | average_rating | number | 방탈출 지점에 속한 게임들의 평점 평균 |
     
